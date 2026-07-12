@@ -43,6 +43,7 @@ Engineering graduate of **EHTP (École Hassania des Travaux Publics)**, Casablan
 
 **Frontend & Mobile** &nbsp;
 ![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=black)
+![Angular](https://img.shields.io/badge/-Angular-DD0031?logo=angular&logoColor=white)
 ![React Native](https://img.shields.io/badge/-React%20Native-000020?logo=expo&logoColor=white)
 ![Flutter](https://img.shields.io/badge/-Flutter-02569B?logo=flutter&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/-Tailwind-06B6D4?logo=tailwindcss&logoColor=white)
@@ -100,15 +101,6 @@ Built an internal **partner-management** web app (**React**, **Node.js/Express**
 - **CPGE MPSI** (preparatory classes), Lycée Mohamed V · 2021–2023
 - **Certifications:** Programming with JavaScript *(Meta)* · .NET Full-Stack Foundation *(Board Infinity)* · Java Programming *(Duke University)* · React JS *(Great Learning)*
 - **Languages:** Arabic (native) · French (C1) · English (fluent)
-
----
-
-### 📊 GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sihamsi&show_icons=true&hide_border=true&count_private=true&theme=default">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sihamsi&layout=compact&hide_border=true&theme=default">
-</p>
 
 ---
 
