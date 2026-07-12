@@ -90,7 +90,7 @@ Built an internal **partner-management** web app (**React**, **Node.js/Express**
 | 💼 [**E-Recrutement**](https://github.com/sihamsi/RecrutementApp) | Recruitment platform with candidate/recruiter spaces, applications and stats | ASP.NET Core MVC · EF Core |
 | 🤝 [**Gestion des Partenaires**](https://github.com/sihamsi/gestion-des-partenaires-) | Partner management with JWT auth, uploads and PDF export | React · Express · MySQL |
 | 🛒 [**EcommerceApp**](https://github.com/sihamsi/EcommerceApp) | Online store with catalog and role-based access (Admin/Supplier/Client) | ASP.NET Core MVC · Identity |
-| 🏗️ [**SIG Construction**](https://github.com/sihamsi/Flutter_Project) | Offline-first mobile app to survey and map data in the field | Flutter · SQLite · Leaflet |
+| 🏗️ [**SIG Construction**](https://github.com/sihamsi/sig-construction) | Offline-first mobile app to survey and map data in the field | Flutter · SQLite · Leaflet |
 
 ---
 
